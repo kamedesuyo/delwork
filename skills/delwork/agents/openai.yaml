@@ -1,0 +1,4 @@
+interface:
+  display_name: "delWork"
+  short_description: "Queue Windows deletion candidates safely for human-reviewed removal"
+  default_prompt: "Use $delwork to register verified obsolete files or inspect the pending deletion queue without deleting directly."

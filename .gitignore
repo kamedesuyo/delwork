@@ -1,0 +1,9 @@
+/dist/
+/tray/target/
+*.tmp
+*.tmp-*
+delWork.pending.json
+delWork.tray-cache.json
+delWork-tray.exe
+.DS_Store
+Thumbs.db
